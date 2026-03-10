@@ -109,5 +109,28 @@ Dokumen untuk setiap produk resmi DAPPRA:
 🌐 https://dappra.com  
 📩 support@dappra.com
 
+<hr>
 
+<h3>DAPPRA Automation Indonesia</h3>
+
+<p>
+Official Website:
+<a href="https://dappra.com" target="_blank">
+DAPPRA Industrial Automation Indonesia
+</a>
+</p>
+
+<p>
+Product Datasheets & Documentation:
+<a href="https://dappra.com/shop/" target="_blank">
+Industrial Automation Products & Technical Documentation
+</a>
+</p>
+
+<p>
+Motor & Driver Systems:
+<a href="https://dappra.com/product-category/motor-driver/" target="_blank">
+Industrial Motor Drivers & Motion Control Systems
+</a>
+</p>
 <!-- force rebuild -->
